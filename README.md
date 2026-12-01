@@ -1,9 +1,11 @@
 # programa-python
 
 **Fase 5 - Evaluación Final POA**
-Curso: Fundamentos de Programación (213022) - UNAD
-Estudiante: Cristian Alexander Manrique Sepúlveda
-Grupo: 213022_424 - Ingeniería de Sistemas
+
+- **Curso:** Fundamentos de Programación (213022) - UNAD
+- **Estudiante:** Cristian Alexander Manrique Sepúlveda
+- **Grupo:** 213022_424
+- **Programa:** Ingeniería de Sistemas
 
 ## Problema 3: Reabastecimiento de inventario
 
